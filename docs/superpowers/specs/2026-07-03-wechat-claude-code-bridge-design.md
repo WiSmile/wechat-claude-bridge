@@ -22,12 +22,13 @@ iLink 服务器 (ilinkai.weixin.qq.com)
 Claude Code (本地)
     ├── 读写工作空间文件
     ├── 执行 Bash 命令
-    └── 推理请求 → Anthropic API
+    └── 推理请求 → 已配置的模型后端 (DeepSeek 等)
 ```
 
 - 消息经腾讯中转（非 E2EE），但上下文、记忆、文件全部在本机
 - 桥接层和 Claude Code 均在本机运行
 - 记忆数据不离开本地硬盘
+- 桥接层不要求 Anthropic 账号，推理走 Claude Code 现有模型配置
 
 ## 工作空间结构
 
@@ -112,4 +113,3 @@ npx weixin-acp start -- claude-agent-acp
 - iPhone + 微信 iOS 最新版（ClawBot 插件已启用）
 - Claude Code >= 2.1.80
 - Node.js >= 20
-- Claude 账号（Pro/Max）
