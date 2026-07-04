@@ -13,6 +13,13 @@ auth.json
 .env
 .env.local
 
+# 私人数据目录 (个人记忆、配置等)
+private/
+memory/
+
+# Claude Code 项目配置
+.claude/
+
 # 构建产物
 dist/
 
